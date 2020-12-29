@@ -1,20 +1,20 @@
-### CircleCI
+## CircleCI
 
-## CI/CD
+### CI/CD
 - React Cinema is configured to use CircleCI for a more automated development experience.
 - Within the root of the repo, the `.circleci` directory houses a `config.yml` file that defines the jobs and workflows we expect our pipeline to be composed of
 
-# Orbs
+### Orbs
 - slack orb: `circleci/slack@4.1.4`
 
-# ENV
+### ENV
 - constant among all of our jobs.
 - app-executor:
     - docker image: `circleci/node:12.19.0`
 - slack-executor:
     - docker image: `cibuilds/bas:latest`
 
-# Resuable Funcs
+### Resuable Funcs
 - `showCurrentBranchName`
 - `restoreCache`
 - `installDependancies`
@@ -22,7 +22,7 @@
 - `installAWSCLI`
 - `buildProject`
 
-# Jobs
+### Jobs
 - build
 - linting
 - prettier
@@ -31,7 +31,7 @@
 - notify-via-slack
 
 
-# Workflows
+### Workflows
 - build_and_deploy
   - jobs:
     - build:

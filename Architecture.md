@@ -11,3 +11,5 @@
             - deploy to AWS Cloudfront:
                 - deployment success / failure triggers slack notification
 
+
+[[images/architectureOverview.png]]

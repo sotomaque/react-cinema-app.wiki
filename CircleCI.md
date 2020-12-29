@@ -35,12 +35,12 @@
 - build_and_deploy
   - jobs:
     - build:
-      - filters:
-        - branches:
-          - only:
-            - develop
-            - staging
-            - main
+        filters:
+          branches:
+            only:
+              - develop
+              - staging
+              - main
     - linting:
         requires:
           - build

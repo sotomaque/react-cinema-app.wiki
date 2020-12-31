@@ -8,10 +8,12 @@
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Client
+- `app/gql/client`
 - define WSS / HTTPS uri (envs)
 - pass Hasura admin secret (env)
 
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Apollo Provider
-- our Apollo Provider wraps the entire application 
+= `app/src/index.js`
+- We provide our previously defined client (from `app/gql/client`) to our application through an Apollo Provider which we wrap our entire application with.

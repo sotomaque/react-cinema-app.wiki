@@ -9,6 +9,7 @@
 
 ## Client
 - `app/gql/client`
+- connects to our cloud-hosted Hasura instance (which references a PostgreSQL table hosted on AWS)
 - define WSS / HTTPS uri (envs)
 - pass Hasura admin secret (env)
 

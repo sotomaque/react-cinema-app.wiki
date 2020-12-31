@@ -15,5 +15,5 @@
 ----------------------------------------------------------------------------------------------------------------------------------------------
 
 ## Apollo Provider
-= `app/src/index.js`
+- `app/src/index.js`
 - We provide our previously defined client (from `app/gql/client`) to our application through an Apollo Provider which we wrap our entire application with.
